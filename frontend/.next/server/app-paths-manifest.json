@@ -1,0 +1,9 @@
+{
+  "/my-purchases/page": "app/my-purchases/page.js",
+  "/profile/page": "app/profile/page.js",
+  "/updates/page": "app/updates/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/accomplishments/page": "app/accomplishments/page.js",
+  "/help/page": "app/help/page.js",
+  "/login/page": "app/login/page.js"
+}
